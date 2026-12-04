@@ -1,0 +1,21 @@
+ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px 24px;
+  padding: 0;
+  margin: 12px 0 0;
+  list-style: none;
+}
+
+li {
+  padding: 10px 14px;
+  border: 1px solid #a9be65;
+  border-radius: 6px;
+  background: #dbf38e;
+}
+
+@media (max-width: 600px) {
+  ul {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,22 @@
+.profile-card {
+  border: 1px solid #a9be65;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 0;
+  background: #dbf38e;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.profile-card h2 {
+  margin-top: 0;
+  color: #283618;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #a9be65;
+  color: #283618;
+  font-size: 0.85rem;
+}
